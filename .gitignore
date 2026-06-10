@@ -1,0 +1,13 @@
+# Run outputs — don't commit
+state_35k.json
+live_report.csv
+02_mapping_chunks/
+01_reads/
+*.bam
+*.bai
+
+# OS
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
